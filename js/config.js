@@ -1,29 +1,46 @@
 /**
  * Configuración centralizada de Koria Joyas y Accesorios (Single Source of Truth).
- * Catálogo curado con fotografías reales categorizadas por línea de producto.
+ * Catálogo ampliado con 43 fotografías reales categorizadas por línea de producto.
  */
 export const KORIA_CONFIG = {
   brandName: 'Koria Joyas y Accesorios',
   founderName: 'Magy Huapaya',
   whatsappPhone: '51935511777',
   products: [
-    // ======================== PULSERAS ========================
+    // ======================== PULSERAS (15) ========================
     {
-      id: 'pulsera-huayruros-plata',
+      id: 'pulsera-doble-hebra-medallas',
       category: 'pulseras',
-      categoryLabel: 'PULSERAS · PLATA 950 Y HUAYRUROS',
-      title: 'Pulseras de Plata y Huayruros',
+      categoryLabel: 'PULSERAS · CRISTALES Y MEDALLAS',
+      title: 'Pulseras Doble Hebra y Medallas',
       price: 'Diseño personalizado',
-      image: './images/webp/prod-pulseras.webp',
-      alt: 'Pulseras artesanales de plata 950 y acero inoxidable con huayruros',
+      image: './images/webp/koria-020.webp',
+      alt: 'Exhibidor de pulseras artesanales doble hebra en cristales, perlas y medallas plateadas',
       imagePosition: 'object-center',
       description:
-        'Elaboradas a mano en plata 950 y acero inoxidable con huayruros y piedras naturales. Raíz cultural peruana con estilo moderno.',
-      materials: 'Plata 950, acero inoxidable, huayruros y piedras naturales',
+        'Pulseras tejidas de doble hebra en cristales facetados y perlas con medallas religiosas, corazón o delfín en acero y zamac.',
+      materials: 'Cristales facetados, perlas, medallas y dijes en zamac/acero',
       dimensions: 'Medida estándar o ajustada a tu muñeca',
-      colors: ['Plata', 'Rojo Huayruro', 'Piedras Naturales'],
+      colors: ['Verde Esmeralda', 'Perla', 'Morado', 'Rojo'],
       productionTime: 'A pedido (2 a 4 días hábiles)',
-      waMessage: 'Hola Koria, me interesan las Pulseras de Plata y Huayruros.',
+      waMessage: 'Hola Koria, me interesan las Pulseras Doble Hebra con Medallas.',
+    },
+    {
+      id: 'pulsera-coleccion-cristales-perlas',
+      category: 'pulseras',
+      categoryLabel: 'PULSERAS · CRISTAL CHECO Y PERLAS',
+      title: 'Colección Cristales, Perlas y Dijes',
+      price: 'Diseño personalizado',
+      image: './images/webp/koria-082.webp',
+      alt: 'Colección de pulseras en cristales checos verdes, tornasolados y perlas con dijes plateados',
+      imagePosition: 'object-center',
+      description:
+        'Selección de pulseras en cristales checos verdes y tornasolados, perlas blancas y dijes plateados.',
+      materials: 'Cristal checo, perlas, hilo resistente, dijes plateados',
+      dimensions: 'Ajustable a medida',
+      colors: ['Verde', 'Tornasol', 'Perla'],
+      productionTime: '2 a 4 días hábiles',
+      waMessage: 'Hola Koria, quiero consultar por la Colección de Cristales, Perlas y Dijes.',
     },
     {
       id: 'pulsera-amatista-milagros',
@@ -77,6 +94,23 @@ export const KORIA_CONFIG = {
       waMessage: 'Hola Koria, quiero consultar por la Pulsera Bicolor Mapa del Perú.',
     },
     {
+      id: 'pulsera-hilo-rojo-dorado',
+      category: 'pulseras',
+      categoryLabel: 'PULSERAS · MACRAMÉ',
+      title: 'Pulsera Hilo Rojo y Esferas Doradas',
+      price: 'Clásica protección',
+      image: './images/webp/koria-010.webp',
+      alt: 'Pulsera tejida en hilo macramé rojo con esferas metálicas doradas',
+      imagePosition: 'object-center',
+      description:
+        'Tejido firme en hilo macramé rojo con esferas metálicas doradas, ideal para uso diario o regalo.',
+      materials: 'Hilo macramé rojo, esferas metálicas doradas',
+      dimensions: 'Nudo corredizo ajustable',
+      colors: ['Rojo', 'Dorado'],
+      productionTime: 'Entrega inmediata / 2 días hábiles',
+      waMessage: 'Hola Koria, me interesa la Pulsera Hilo Rojo y Esferas Doradas.',
+    },
+    {
       id: 'pulsera-macrame-flores-san-benito',
       category: 'pulseras',
       categoryLabel: 'PULSERAS · MACRAMÉ',
@@ -92,6 +126,23 @@ export const KORIA_CONFIG = {
       colors: ['Rojo', 'Celeste', 'Rosa', 'Blanco'],
       productionTime: '2 a 3 días hábiles',
       waMessage: 'Hola Koria, me interesan las Pulseras Macramé Flores San Benito.',
+    },
+    {
+      id: 'pulsera-flores-rojas-san-benito',
+      category: 'pulseras',
+      categoryLabel: 'PULSERAS · MACRAMÉ',
+      title: 'Pulsera Flores Rojas San Benito',
+      price: 'A pedido',
+      image: './images/webp/koria-009.webp',
+      alt: 'Pulsera macramé marrón con flores de mostacillas rojas y medalla San Benito dorada',
+      imagePosition: 'object-center',
+      description:
+        'Detalle artesanal con flores en mostacillas rojas, balines dorados y medalla dorada de San Benito.',
+      materials: 'Hilo macramé, mostacillas rojas, balines y medalla dorada',
+      dimensions: 'Ajustable',
+      colors: ['Marrón', 'Rojo', 'Dorado'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, quiero consultar por la Pulsera Flores Rojas San Benito.',
     },
     {
       id: 'pulsera-ojo-tigre-hematita',
@@ -111,6 +162,23 @@ export const KORIA_CONFIG = {
       waMessage: 'Hola Koria, quiero consultar por la Pulsera Ojo de Tigre y Hematita.',
     },
     {
+      id: 'pulsera-amatista-ojo-tigre',
+      category: 'pulseras',
+      categoryLabel: 'PULSERAS · PIEDRA NATURAL',
+      title: 'Pulsera Amatista y Ojo de Tigre',
+      price: 'Diseño único',
+      image: './images/webp/koria-016.webp',
+      alt: 'Pulsera artesanal en esferas de amatista y ojo de tigre con medalla San Benito',
+      imagePosition: 'object-center',
+      description:
+        'Esferas naturales de amatista y ojo de tigre con separadores plateados y medalla de San Benito.',
+      materials: 'Amatista, ojo de tigre, separadores plateados, cordón negro',
+      dimensions: 'Ajustable',
+      colors: ['Morado', 'Ámbar', 'Plata'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, me interesa la Pulsera Amatista y Ojo de Tigre.',
+    },
+    {
       id: 'pulsera-lapislazuli-san-benito',
       category: 'pulseras',
       categoryLabel: 'PULSERAS · PIEDRA NATURAL',
@@ -126,6 +194,40 @@ export const KORIA_CONFIG = {
       colors: ['Azul Lapislázuli', 'Ámbar', 'Plata'],
       productionTime: '2 a 3 días hábiles',
       waMessage: 'Hola Koria, me interesa la Pulsera Lapislázuli y Ojo de Tigre.',
+    },
+    {
+      id: 'pulsera-cristal-azul-rey',
+      category: 'pulseras',
+      categoryLabel: 'PULSERAS · CRISTALES',
+      title: 'Pulsera Cristal Azul Rey San Benito',
+      price: 'A pedido',
+      image: './images/webp/koria-018.webp',
+      alt: 'Pulsera en cristales facetados azul cobalto con medalla plateada de San Benito',
+      imagePosition: 'object-center',
+      description:
+        'Cristales facetados azul cobalto intenso con separadores plateados y medalla de San Benito.',
+      materials: 'Cristales facetados, separadores y medalla plateada',
+      dimensions: 'Ajustable',
+      colors: ['Azul Cobalto', 'Plata'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, quiero consultar por la Pulsera Cristal Azul Rey San Benito.',
+    },
+    {
+      id: 'pulsera-esmeralda-san-judas',
+      category: 'pulseras',
+      categoryLabel: 'PULSERAS · CRISTALES',
+      title: 'Pulsera Esmeralda San Judas Tadeo',
+      price: 'A pedido',
+      image: './images/webp/koria-019.webp',
+      alt: 'Pulsera en cristales facetados verde esmeralda con dije plateado de San Judas Tadeo',
+      imagePosition: 'object-center',
+      description:
+        'Cristales facetados verde esmeralda combinados con dije plateado de San Judas Tadeo.',
+      materials: 'Cristales facetados verde esmeralda, dije plateado',
+      dimensions: 'Ajustable',
+      colors: ['Verde Esmeralda', 'Plata'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, me interesa la Pulsera Esmeralda San Judas Tadeo.',
     },
     {
       id: 'pulsera-nudo-bruja-negro',
@@ -162,7 +264,7 @@ export const KORIA_CONFIG = {
       waMessage: 'Hola Koria, me interesan las Pulseras en Piedra Natural Personalizadas.',
     },
 
-    // ======================== COLLARES ========================
+    // ======================== COLLARES (8) ========================
     {
       id: 'collar-arbol-vida-multicolor',
       category: 'collares',
@@ -198,6 +300,23 @@ export const KORIA_CONFIG = {
       waMessage: 'Hola Koria, me interesa el Collar Étnico Cruz de Madera.',
     },
     {
+      id: 'collar-largo-bicolor-madera',
+      category: 'collares',
+      categoryLabel: 'COLLARES · MADERA NATURAL',
+      title: 'Collar Largo Bicolor en Madera',
+      price: 'Diseño natural',
+      image: './images/webp/koria-001.webp',
+      alt: 'Collar largo artesanal con cuentas de madera marrón oscuro y natural',
+      imagePosition: 'object-center',
+      description:
+        'Collar ligero de estilo orgánico elaborado con cuentas de madera marrón oscuro y natural sobre cordón marrón.',
+      materials: 'Cuentas de madera natural y teñida, cordón marrón',
+      dimensions: 'Largo ajustable',
+      colors: ['Marrón Oscuro', 'Madera Natural'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, quiero consultar por el Collar Largo Bicolor en Madera.',
+    },
+    {
       id: 'collar-murano-perlas',
       category: 'collares',
       categoryLabel: 'COLLARES · MURANO Y PERLAS',
@@ -213,6 +332,23 @@ export const KORIA_CONFIG = {
       colors: ['Murano', 'Perla', 'Tonos Tierra'],
       productionTime: 'A pedido (2 a 5 días hábiles)',
       waMessage: 'Hola Koria, quiero ver los Collares de Murano y Perlas.',
+    },
+    {
+      id: 'collar-eslabones-medallon',
+      category: 'collares',
+      categoryLabel: 'COLLARES · ACERO DORADO',
+      title: 'Collar Cadena Eslabones Medallón',
+      price: 'Acero inoxidable',
+      image: './images/webp/koria-071.webp',
+      alt: 'Collar de cadena de eslabones con dije medallón en acero inoxidable dorado',
+      imagePosition: 'object-center',
+      description:
+        'Cadena moderna de eslabones en acero inoxidable dorado con dije medallón personalizable.',
+      materials: 'Acero inoxidable dorado',
+      dimensions: '45 cm aprox.',
+      colors: ['Dorado'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, me interesa el Collar Cadena Eslabones Medallón.',
     },
     {
       id: 'set-collar-eslabones-agata',
@@ -232,6 +368,23 @@ export const KORIA_CONFIG = {
       waMessage: 'Hola Koria, quiero consultar por el Set Collar Eslabones y Pulsera Ágata.',
     },
     {
+      id: 'set-collar-volcanica-dorado',
+      category: 'collares',
+      categoryLabel: 'COLLARES · ACERO Y PIEDRA',
+      title: 'Set Collar Dorado y Pulsera Volcánica',
+      price: 'Set completo',
+      image: './images/webp/koria-075.webp',
+      alt: 'Set de collar en acero dorado con pulsera de piedra volcánica negra',
+      imagePosition: 'object-center',
+      description:
+        'Cadena y medallón en acero inoxidable dorado junto con pulsera en cuentas de piedra volcánica negra.',
+      materials: 'Acero inoxidable dorado, piedra volcánica negra',
+      dimensions: 'Collar 45 cm + Pulsera ajustable',
+      colors: ['Dorado', 'Negro Volcánico'],
+      productionTime: '2 a 4 días hábiles',
+      waMessage: 'Hola Koria, quiero consultar por el Set Collar Dorado y Pulsera Volcánica.',
+    },
+    {
       id: 'set-collar-sodalita-dorado',
       category: 'collares',
       categoryLabel: 'COLLARES · ACERO Y PIEDRA',
@@ -249,7 +402,7 @@ export const KORIA_CONFIG = {
       waMessage: 'Hola Koria, me interesa el Set Collar Dorado y Pulsera Sodalita.',
     },
 
-    // ==================== PROTECTORES HOGAR Y AUTO ====================
+    // ==================== PROTECTORES HOGAR Y AUTO (8) ====================
     {
       id: 'protector-milagros-morado',
       category: 'protectores',
@@ -266,6 +419,23 @@ export const KORIA_CONFIG = {
       colors: ['Morado', 'Crema'],
       productionTime: 'Entrega inmediata / A pedido',
       waMessage: 'Hola Koria, quiero consultar por el Protector Señor de los Milagros.',
+    },
+    {
+      id: 'protector-leon-xiv-dijes',
+      category: 'protectores',
+      categoryLabel: 'PROTECTORES · ZAMAC Y PERLAS',
+      title: 'Protector de Puerta León XIV y Dijes',
+      price: 'Hogar y regalos',
+      image: './images/webp/koria-045.webp',
+      alt: 'Protector de puerta en perlas nacaradas, cordones rojo y crema con medalla ovalada y dijes en zamac',
+      imagePosition: 'object-center',
+      description:
+        'Perlas nacaradas, cordones rojo y crema con medalla ovalada y dijes religiosos en zamac plateado.',
+      materials: 'Perlas nacaradas, cordón, medalla y dijes en zamac',
+      dimensions: 'Para puerta principal',
+      colors: ['Crema', 'Rojo', 'Plata'],
+      productionTime: '2 a 4 días hábiles',
+      waMessage: 'Hola Koria, me interesa el Protector de Puerta León XIV y Dijes.',
     },
     {
       id: 'protector-madera-tornasol',
@@ -285,6 +455,23 @@ export const KORIA_CONFIG = {
       waMessage: 'Hola Koria, me interesa el Protector de Madera y Cristales Tornasol.',
     },
     {
+      id: 'protector-madera-san-benito',
+      category: 'protectores',
+      categoryLabel: 'PROTECTORES · MADERA Y ZAMAC',
+      title: 'Protector Madera y Medalla San Benito',
+      price: 'Hogar y regalos',
+      image: './images/webp/koria-053.webp',
+      alt: 'Protector de puerta con cuentas de madera natural, borla de algodón crema y medalla San Benito',
+      imagePosition: 'object-center',
+      description:
+        'Diseño cálido en cuentas de madera natural, borla de algodón crema y medalla de San Benito en zamac.',
+      materials: 'Madera natural, borla de algodón, medalla San Benito zamac',
+      dimensions: 'Para puerta o pared',
+      colors: ['Madera Natural', 'Crema'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, quiero consultar por el Protector Madera y Medalla San Benito.',
+    },
+    {
       id: 'protector-san-benito-negro',
       category: 'protectores',
       categoryLabel: 'PROTECTORES · ZAMAC Y CRISTAL',
@@ -300,6 +487,23 @@ export const KORIA_CONFIG = {
       colors: ['Negro', 'Transparente', 'Plata'],
       productionTime: 'Entrega inmediata / A pedido',
       waMessage: 'Hola Koria, quiero consultar por el Protector San Benito Cristal Negro.',
+    },
+    {
+      id: 'protector-san-benito-negro-dorado',
+      category: 'protectores',
+      categoryLabel: 'PROTECTORES · ZAMAC DORADO',
+      title: 'Protector San Benito Negro y Dorado',
+      price: 'Hogar y auto',
+      image: './images/webp/koria-043.webp',
+      alt: 'Protector de auto o puerta en cristales negros facetados, mostacillas doradas y medalla San Benito dorada',
+      imagePosition: 'object-center',
+      description:
+        'Cristales negros facetados con acentos dorados, medalla de San Benito en zamac dorado y borla negra.',
+      materials: 'Cristales negros, mostacillas doradas, zamac dorado, borla',
+      dimensions: 'Ideal para auto o puerta',
+      colors: ['Negro', 'Dorado'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, me interesa el Protector San Benito Negro y Dorado.',
     },
     {
       id: 'protector-san-benito-azul',
@@ -318,8 +522,25 @@ export const KORIA_CONFIG = {
       productionTime: '2 a 3 días hábiles',
       waMessage: 'Hola Koria, me interesa el Protector de Auto San Benito Azul.',
     },
+    {
+      id: 'protector-san-benito-lila',
+      category: 'protectores',
+      categoryLabel: 'PROTECTORES · ZAMAC Y CRISTAL',
+      title: 'Protector de Puerta San Benito Lila',
+      price: 'Hogar y regalos',
+      image: './images/webp/koria-058.webp',
+      alt: 'Protector de puerta con cristales lila y transparentes, medalla San Benito plateada y borla lila',
+      imagePosition: 'object-center',
+      description:
+        'Cristales lila y transparentes tejidos con medalla de San Benito en zamac plateado y borla lila.',
+      materials: 'Cristales lila, medalla San Benito zamac plateado, borla',
+      dimensions: 'Ideal para puerta o dormitorio',
+      colors: ['Lila', 'Transparente', 'Plata'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, quiero consultar por el Protector de Puerta San Benito Lila.',
+    },
 
-    // ==================== DENARIOS Y DETENTES ====================
+    // ==================== DENARIOS Y DETENTES (2) ====================
     {
       id: 'denario-santa-rosa',
       category: 'denarios',
@@ -355,23 +576,74 @@ export const KORIA_CONFIG = {
       waMessage: 'Hola Koria, me interesa el Denario de Nudos Llave San Benito.',
     },
 
-    // ==================== LLAVEROS Y STRAPS ====================
+    // ==================== LLAVEROS Y STRAPS (5) ====================
     {
-      id: 'llavero-paracord-personalizado',
+      id: 'llavero-paracord-guinda',
       category: 'llaveros',
-      categoryLabel: 'LLAVEROS · PARACORD CON NOMBRE',
-      title: 'Llaveros Paracord Personalizados',
+      categoryLabel: 'LLAVEROS · PARACORD PERSONALIZADO',
+      title: 'Llavero Paracord Guinda Personalizado',
       price: 'Souvenirs y regalos',
       image: './images/webp/koria-084.webp',
       alt: 'Llavero artesanal en cordón paracord guinda con cuentas de letras personalizadas',
       imagePosition: 'object-center',
       description:
-        'Llaveros tejidos en cordón paracord con mosquetón metálico, cuentas acrílicas y letras personalizadas (nombres o frases).',
+        'Llavero tejido en cordón paracord guinda con mosquetón metálico, cuentas acrílicas y nombre o palabra personalizada.',
       materials: 'Cordón paracord, mosquetón metálico, cuentas y letras acrílicas',
       dimensions: 'Estándar para llaves, mochila o cartera',
-      colors: ['Guinda', 'Gris', 'Fucsia', 'Verde Neón', 'Naranja'],
+      colors: ['Guinda', 'Multicolor'],
       productionTime: '2 a 3 días hábiles (descuentos por volumen)',
-      waMessage: 'Hola Koria, quiero cotizar Llaveros Paracord Personalizados con nombre.',
+      waMessage: 'Hola Koria, quiero cotizar Llaveros Paracord Guinda Personalizados.',
+    },
+    {
+      id: 'llavero-paracord-naranja',
+      category: 'llaveros',
+      categoryLabel: 'LLAVEROS · PARACORD PERSONALIZADO',
+      title: 'Llavero Paracord Naranja Estrella',
+      price: 'Souvenirs y regalos',
+      image: './images/webp/koria-083.webp',
+      alt: 'Llavero en cordón paracord naranja con estrella acrílica y letras personalizadas',
+      imagePosition: 'object-center',
+      description:
+        'Cordón paracord naranja resistente con argolla metálica, dije estrella amarillo y cuentas de letras.',
+      materials: 'Cordón paracord, argolla metálica, estrella y letras acrílicas',
+      dimensions: 'Estándar para llaves o mochila',
+      colors: ['Naranja', 'Amarillo'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, me interesa el Llavero Paracord Naranja Estrella.',
+    },
+    {
+      id: 'llavero-paracord-gris',
+      category: 'llaveros',
+      categoryLabel: 'LLAVEROS · PARACORD PERSONALIZADO',
+      title: 'Llavero Paracord Gris Pastel',
+      price: 'Souvenirs y regalos',
+      image: './images/webp/koria-085.webp',
+      alt: 'Llavero en cordón paracord gris con estrella acrílica rosa y cuentas pastel',
+      imagePosition: 'object-center',
+      description:
+        'Cordón paracord gris combinado con dije estrella rosa, cuentas pastel y nombre personalizado.',
+      materials: 'Cordón paracord gris, cuentas pastel, letras acrílicas',
+      dimensions: 'Estándar',
+      colors: ['Gris', 'Rosa Pastel'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, quiero consultar por el Llavero Paracord Gris Pastel.',
+    },
+    {
+      id: 'llavero-paracord-verde',
+      category: 'llaveros',
+      categoryLabel: 'LLAVEROS · PARACORD PERSONALIZADO',
+      title: 'Llavero Paracord Verde Neón',
+      price: 'Souvenirs y regalos',
+      image: './images/webp/koria-086.webp',
+      alt: 'Llavero paracord verde neón con dije estrella, cascabel y letras personalizadas',
+      imagePosition: 'object-center',
+      description:
+        'Cordón paracord verde vibrante con dije estrella, cascabel blanco, cuenta floral y palabra personalizada.',
+      materials: 'Cordón paracord, cascabel, cuentas y letras acrílicas',
+      dimensions: 'Estándar',
+      colors: ['Verde Neón', 'Blanco'],
+      productionTime: '2 a 3 días hábiles',
+      waMessage: 'Hola Koria, me interesa el Llavero Paracord Verde Neón.',
     },
     {
       id: 'llavero-piedras-murano',
@@ -391,7 +663,7 @@ export const KORIA_CONFIG = {
       waMessage: 'Hola Koria, me interesan los Llaveros y Straps en Murano.',
     },
 
-    // ==================== COLGADORES DE LENTES ====================
+    // ==================== COLGADORES DE LENTES (5) ====================
     {
       id: 'colgador-lentes-rosas-coral',
       category: 'lentes',
@@ -425,6 +697,40 @@ export const KORIA_CONFIG = {
       colors: ['Negro', 'Rosa Pastel', 'Dorado'],
       productionTime: 'A pedido (2 a 3 días hábiles)',
       waMessage: 'Hola Koria, me interesa el Colgador de Lentes Negro, Rosa y Flores.',
+    },
+    {
+      id: 'colgador-lentes-zafiro',
+      category: 'lentes',
+      categoryLabel: 'LENTES · CRISTALES Y ROSAS',
+      title: 'Colgador Lentes Rosas Crema y Zafiro',
+      price: 'A tu medida',
+      image: './images/webp/koria-027.webp',
+      alt: 'Colgador para lentes con cristales rosa pálido, azul zafiro y rosas de resina crema',
+      imagePosition: 'object-center',
+      description:
+        'Cristales en tonos rosa pálido, malva y azul zafiro combinados con rosas de resina crema y cuentas doradas.',
+      materials: 'Cristales facetados, rosas de resina, cuentas doradas, gomas',
+      dimensions: '70 cm aprox.',
+      colors: ['Crema', 'Azul Zafiro', 'Rosa'],
+      productionTime: 'A pedido (2 a 3 días hábiles)',
+      waMessage: 'Hola Koria, quiero consultar por el Colgador Lentes Rosas Crema y Zafiro.',
+    },
+    {
+      id: 'colgador-lentes-chakras-menta',
+      category: 'lentes',
+      categoryLabel: 'LENTES · PIEDRA NATURAL',
+      title: 'Colgador Lentes 7 Chakras y Perlas',
+      price: 'A tu medida',
+      image: './images/webp/koria-028.webp',
+      alt: 'Colgador para lentes con piedras naturales 7 chakras, mostacillas menta y perla de río',
+      imagePosition: 'object-center',
+      description:
+        'Mostacillas verde menta combinadas con piedras naturales de los 7 chakras en chips y perla de río.',
+      materials: 'Piedras naturales 7 chakras, perla de río, mostacillas menta',
+      dimensions: '70 cm aprox.',
+      colors: ['Verde Menta', '7 Chakras'],
+      productionTime: 'A pedido (2 a 3 días hábiles)',
+      waMessage: 'Hola Koria, me interesa el Colgador Lentes 7 Chakras y Perlas.',
     },
     {
       id: 'colgador-lentes-perlas-corazones',
