@@ -69,10 +69,11 @@ export class HeroCarouselController {
 
     this.dots.forEach((dot, idx) => {
       const isActive = idx === this.currentIndex;
-      dot.classList.toggle('bg-primary', isActive);
-      dot.classList.toggle('w-6', isActive);
-      dot.classList.toggle('bg-outline-variant', !isActive);
-      dot.classList.toggle('w-2', !isActive);
+      const bar = dot.querySelector('span') || dot;
+      bar.classList.toggle('bg-primary', isActive);
+      bar.classList.toggle('w-6', isActive);
+      bar.classList.toggle('bg-outline-variant', !isActive);
+      bar.classList.toggle('w-2', !isActive);
       dot.setAttribute('aria-current', isActive ? 'true' : 'false');
     });
 

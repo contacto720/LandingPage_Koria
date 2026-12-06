@@ -8,7 +8,7 @@ const CATEGORY_DEFAULTS = {
   protectores: { prefix: 'PROTECTORES', dimensions: 'Ideal para puerta o espejo retrovisor', productionTime: '2 a 3 días hábiles' },
   denarios: { prefix: 'DENARIOS', dimensions: 'Formato bolsillo o recuerdo', productionTime: 'Individual o por volumen' },
   llaveros: { prefix: 'LLAVEROS', dimensions: 'Estándar para llaves, mochila o cartera', productionTime: '2 a 3 días hábiles' },
-  lentes: { prefix: 'LENTES', dimensions: '70 cm aprox. (gomas ajustables)', productionTime: '2 a 3 días hábiles' },
+  lentes: { prefix: 'COLGADORES DE LENTES', dimensions: '70 cm aprox. (gomas ajustables)', productionTime: '2 a 3 días hábiles' },
 };
 
 /**
