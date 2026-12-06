@@ -5,6 +5,7 @@
 const CATEGORY_DEFAULTS = {
   collares: { prefix: 'COLLARES', dimensions: '45 cm aprox. (personalizable)', productionTime: '2 a 4 días hábiles' },
   pulseras: { prefix: 'PULSERAS', dimensions: 'Ajustable a tu muñeca', productionTime: '2 a 4 días hábiles' },
+  tobilleras: { prefix: 'TOBILLERAS', dimensions: '22 a 26 cm (ajustable)', productionTime: 'A pedido (2 a 3 días hábiles)' },
   protectores: { prefix: 'PROTECTORES HOGAR Y AUTO', dimensions: 'Ideal para puerta, hogar o espejo retrovisor', productionTime: '2 a 3 días hábiles' },
   llaveros: { prefix: 'LLAVEROS', dimensions: 'Estándar para llaves, mochila o cartera', productionTime: '2 a 3 días hábiles' },
   rosarios: { prefix: 'ROSARIOS', dimensions: 'Medida tradicional o bolsillo', productionTime: 'A pedido (2 a 4 días hábiles)' },
@@ -86,7 +87,16 @@ export const KORIA_CONFIG = {
       'Diseños en piedra volcánica, ágata, ónix mate y ojo de tigre con dijes metálicos esmaltados personalizados.',
       'Piedra volcánica, ágata, ónix, ojo de tigre, dijes esmaltados', ['Negro', 'Marrón', 'Azul', 'Guinda']),
 
-    // ======================== COLLARES (8) ========================
+    // ======================== COLLARES (11) ========================
+    item('collar-cristal-menta', 'collares', 'CRISTALES TORNASOL', 'Collar Cristal Verde Menta Tornasol', 'Pieza única', 'collar-cristal-menta',
+      'Collar artesanal elaborado con cristales facetados verde menta tornasol y broche dorado.',
+      'Cristales facetados tornasol, broche dorado', ['Verde Menta', 'Dorado']),
+    item('collar-turquesa-perlas', 'collares', 'CRISTALES Y PERLAS', 'Collar Cristales Turquesa, Azul y Perlas', 'Diseño exclusivo', 'collar-turquesa-perlas',
+      'Combinación elegante de cristales turquesa y azul marino con perlas blancas de río y detalles dorados.',
+      'Cristales facetados, perlas de río, separadores y broche dorado', ['Turquesa', 'Azul Marino', 'Perla']),
+    item('collar-cristal-celeste', 'collares', 'CRISTALES TORNASOL', 'Collar Cristal Celeste Turquesa', 'Pieza única', 'collar-cristal-celeste',
+      'Collar luminoso en cristales facetados celeste turquesa tornasol con broche de acero dorado.',
+      'Cristales facetados tornasol, broche de acero dorado', ['Celeste Turquesa', 'Dorado']),
     item('collar-arbol-vida-multicolor', 'collares', 'MADERA Y DIJE', 'Collar Árbol de la Vida Multicolor', 'Pieza única', 'koria-003',
       'Cuentas de madera natural y teñida en tonos turquesa, morado y verde con dije tallado del Árbol de la Vida.',
       'Cuentas de madera natural y teñida, dije tallado en madera', ['Multicolor', 'Madera Natural']),
@@ -111,6 +121,11 @@ export const KORIA_CONFIG = {
     item('set-collar-sodalita-dorado', 'collares', 'ACERO Y PIEDRA', 'Set Collar Dorado y Pulsera Sodalita', 'Set completo', 'koria-078',
       'Cadena fina en acero dorado con dije medallón y pulsera tejida en piedra natural sodalita azul.',
       'Acero inoxidable dorado, piedra natural sodalita azul', ['Dorado', 'Azul Sodalita'], { dimensions: 'Collar 45 cm + Pulsera ajustable' }),
+
+    // ======================== TOBILLERAS (1) ========================
+    item('tobillera-artesanal-personalizada', 'tobilleras', 'HILO, PLATA Y CRISTALES', 'Tobilleras Artesanales Personalizadas', 'A tu medida', 'koria-082',
+      'Tobilleras hechas a mano en hilo resistente, cristales, perlas y dijes de plata 950 o acero inoxidable para lucir todo el año.',
+      'Cristales facetados, perlas, hilo macramé, acero o plata 950', ['Personalizable a pedido']),
 
     // ======================== PROTECTORES (8) ========================
     item('protector-milagros-morado', 'protectores', 'ZAMAC Y PERLAS', 'Protector Señor de los Milagros', 'Hogar y auto', 'koria-046',

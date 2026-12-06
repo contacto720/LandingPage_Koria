@@ -170,8 +170,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- Top Navigation -->
     <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
       <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
-        <a href="#inicio" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg">
-          <img src="./images/webp/logo-header.webp" alt="Logo oficial de Koria Joyas y Accesorios" width="140" height="64" class="h-11 w-auto rounded-lg border border-outline-variant">
+        <a href="#inicio" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <img src="./images/webp/logo-header.webp" alt="Logo oficial de Koria Joyas y Accesorios" width="140" height="64" class="h-11 w-auto border border-outline-variant">
         </a>
 
         <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Navegación principal">
@@ -208,108 +208,38 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <main class="flex-1">
 
-      <!-- Editorial Split Showcase Hero (con fondo difuminado detrás del slider) -->
-      <section id="inicio" class="relative bg-surface border-b border-outline-variant overflow-hidden">
-        <!-- Capa de fondo difuminada -->
-        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
-          <img src="./images/webp/koria-020.webp" alt="" class="w-full h-full object-cover blur-2xl opacity-25 scale-110">
-          <div class="absolute inset-0 bg-gradient-to-br from-surface/95 via-surface-container-low/85 to-surface-variant/75"></div>
-        </div>
-        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg py-gutter-xl md:py-section">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
-            <!-- Capa tipográfica publicitaria -->
-            <div class="lg:col-span-5 flex flex-col items-start gap-gutter-md">
+      <!-- Hero con Portada Oficial de Facebook íntegra (Propuesta elegida) -->
+      <section id="inicio" class="bg-surface-container-low py-gutter-lg md:py-gutter-xl border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="bg-surface-container-lowest rounded-2xl border border-outline-variant shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-8 aspect-[16/9] bg-surface-container-low overflow-hidden">
+              <img src="./images/webp/fb-portada.webp" alt="Koria Joyas y Accesorios — Una joya, una historia, un diseño que enamora" width="960" height="542" fetchpriority="high" decoding="async" class="w-full h-full object-cover">
+            </div>
+            <div class="lg:col-span-4 p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
               <div class="flex flex-wrap items-center gap-2">
-                <span role="status" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-variant border border-outline-variant text-on-surface-variant font-body text-label-sm">
+                <span role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-variant text-on-surface-variant font-body text-label-sm">
                   <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">auto_awesome</span>
-                  <span data-design-text-token="label-sm">Hecho a mano · Personalizados</span>
+                  <span data-design-text-token="label-sm">Hecho a mano</span>
                 </span>
-                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-secondary-container border border-secondary/30 text-on-secondary-container font-body text-label-sm">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-body text-label-sm">
                   <span class="material-symbols-outlined text-title-md" aria-hidden="true">workspace_premium</span>
                   <span data-design-text-token="label-sm">Asociados a la CCL</span>
                 </span>
               </div>
-
-              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-md text-on-surface text-balance">
-                Una joya, una historia, un diseño que enamora
-              </h1>
-
-              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
-                Combinamos herencia cultural y étnica con estilo moderno en <strong class="text-on-surface font-bold">plata 950, acero inoxidable, cristal de Murano y piedras naturales</strong>.
+              <span class="font-mono text-mono-sm text-secondary uppercase">@koriajoyasyaccesorios</span>
+              <h1 class="font-headline text-headline-lg text-on-surface text-balance">Joyas hechas arte en Perú</h1>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                Combinamos nuestra herencia cultural y étnica con un estilo moderno en plata 950, acero inoxidable, cristal de Murano y piedras naturales.
               </p>
-
-              <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
-                <a href="#catalogo" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary text-on-primary font-body text-label-lg shadow-sm transition-all duration-state-change hover:bg-primary-container hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-                  <span data-design-text-token="label-lg">Explorar catálogo</span>
-                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_downward</span>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <a href="#catalogo" class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-primary text-on-primary font-label text-label-sm hover:bg-primary-container transition-colors">
+                  <span>Explorar catálogo</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
                 </a>
-
-                <a href="https://wa.me/51935511777?text=Hola%20Magy%2C%20quisiera%20cotizar%20una%20joya%20personalizada" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-body text-label-lg transition-all duration-state-change hover:bg-surface-container-low hover:border-primary">
-                  <span class="material-symbols-outlined text-title-lg text-secondary" aria-hidden="true">chat</span>
-                  <span data-design-text-token="label-lg">Diseño a medida</span>
+                <a href="https://wa.me/51935511777?text=Hola%20Magy%2C%20quisiera%20cotizar%20una%20joya%20personalizada" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full border border-outline-variant bg-surface-container-low text-on-surface font-label text-label-sm hover:bg-surface-container transition-colors">
+                  <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">chat</span>
+                  <span>Diseño personalizado</span>
                 </a>
-              </div>
-
-              <div class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-gutter-sm border-t border-outline-variant/70 w-full text-label-sm text-on-surface-variant">
-                <span class="inline-flex items-center gap-1.5">
-                  <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">verified</span>
-                  Garantía 6 meses
-                </span>
-                <span class="inline-flex items-center gap-1.5">
-                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">local_shipping</span>
-                  Envíos Shalom y Rappi
-                </span>
-              </div>
-            </div>
-
-            <!-- Capa visual: Carrusel de portadas oficiales y fotos reales -->
-            <div class="lg:col-span-7 relative">
-              <div class="relative rounded-2xl border border-outline-variant bg-surface-container-lowest p-2 shadow-lg">
-                <div id="hero-carousel" class="relative aspect-[16/9] rounded-xl overflow-hidden bg-surface-container-low">
-                  <!-- Slide 1: Pulseras Doble Hebra y Medallas -->
-                  <div data-hero-slide data-caption="Pulseras Doble Hebra en Cristales, Perlas y Medallas" class="absolute inset-0 transition-opacity duration-500 opacity-100 bg-surface-variant/30 flex items-center justify-center p-3">
-                    <img src="./images/webp/koria-020.webp" alt="Exhibidor real de pulseras doble hebra en cristales y perlas" fetchpriority="high" decoding="async" class="w-full h-full object-contain rounded-lg">
-                  </div>
-                  <!-- Slide 2: Colección Piedras Naturales -->
-                  <div data-hero-slide data-caption="Pulseras Personalizadas en Piedra Volcánica, Ágata y Ónix" class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none bg-surface-variant/30 flex items-center justify-center p-3">
-                    <img src="./images/webp/koria-079.webp" alt="Colección real de pulseras en piedras naturales" loading="lazy" decoding="async" class="w-full h-full object-contain rounded-lg">
-                  </div>
-                  <!-- Slide 3: Protectores de Hogar y Auto -->
-                  <div data-hero-slide data-caption="Protectores para Hogar y Auto en Zamac y Cristales" class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none bg-surface-variant/30 flex items-center justify-center p-3">
-                    <img src="./images/webp/koria-046.webp" alt="Protector artesanal Señor de los Milagros con borla crema" loading="lazy" decoding="async" class="w-full h-full object-contain rounded-lg">
-                  </div>
-                  <!-- Slide 4: Collares en Madera y Murano -->
-                  <div data-hero-slide data-caption="Collares Artesanales en Madera, Murano y Acero" class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none bg-surface-variant/30 flex items-center justify-center p-3">
-                    <img src="./images/webp/koria-003.webp" alt="Collar Árbol de la Vida multicolor en madera natural" loading="lazy" decoding="async" class="w-full h-full object-contain rounded-lg">
-                  </div>
-                  <!-- Slide 5: El Taller de Koria -->
-                  <div data-hero-slide data-caption="El Taller de Koria · Clases Presenciales y Online" class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none bg-surface-variant/30 flex items-center justify-center p-3">
-                    <img src="./images/webp/koria-059.webp" alt="Mesa de trabajo y caballete oficial de El Taller de Koria" loading="lazy" decoding="async" class="w-full h-full object-contain rounded-lg">
-                  </div>
-
-                  <!-- Controles Prev / Next -->
-                  <button id="hero-prev" type="button" aria-label="Portada anterior" class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-surface-container-lowest/90 border border-outline-variant text-on-surface flex items-center justify-center shadow-sm hover:bg-surface-container-lowest transition-colors">
-                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
-                  </button>
-                  <button id="hero-next" type="button" aria-label="Siguiente portada" class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-surface-container-lowest/90 border border-outline-variant text-on-surface flex items-center justify-center shadow-sm hover:bg-surface-container-lowest transition-colors">
-                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span>
-                  </button>
-                </div>
-
-                <!-- Pie de carrusel: caption + dots -->
-                <div class="mt-2.5 px-2 pb-1 flex flex-wrap items-center justify-between gap-2 text-label-sm text-on-surface-variant">
-                  <span class="inline-flex items-center gap-1.5 font-mono text-mono-sm">
-                    <span class="w-2 h-2 rounded-full bg-secondary"></span>
-                    <span id="hero-caption">Pulseras Doble Hebra en Cristales, Perlas y Medallas</span>
-                  </span>
-                  <div id="hero-dots" class="flex items-center gap-0.5" role="group" aria-label="Indicadores de portada">
-                    <button type="button" data-hero-dot aria-label="Portada 1" aria-current="true" class="min-w-[24px] min-h-[24px] p-1.5 flex items-center justify-center"><span class="block h-2 w-6 rounded-full bg-primary transition-all duration-200"></span></button>
-                    <button type="button" data-hero-dot aria-label="Portada 2" aria-current="false" class="min-w-[24px] min-h-[24px] p-1.5 flex items-center justify-center"><span class="block h-2 w-2 rounded-full bg-outline-variant transition-all duration-200"></span></button>
-                    <button type="button" data-hero-dot aria-label="Portada 3" aria-current="false" class="min-w-[24px] min-h-[24px] p-1.5 flex items-center justify-center"><span class="block h-2 w-2 rounded-full bg-outline-variant transition-all duration-200"></span></button>
-                    <button type="button" data-hero-dot aria-label="Portada 4" aria-current="false" class="min-w-[24px] min-h-[24px] p-1.5 flex items-center justify-center"><span class="block h-2 w-2 rounded-full bg-outline-variant transition-all duration-200"></span></button>
-                    <button type="button" data-hero-dot aria-label="Portada 5" aria-current="false" class="min-w-[24px] min-h-[24px] p-1.5 flex items-center justify-center"><span class="block h-2 w-2 rounded-full bg-outline-variant transition-all duration-200"></span></button>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -363,32 +293,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
-      <!-- Portada Oficial de Marca (Facebook) -->
-      <section class="bg-surface-container-low py-gutter-xl border-b border-outline-variant">
-        <div class="max-w-7xl mx-auto px-gutter-lg">
-          <div class="bg-surface-container-lowest rounded-2xl border border-outline-variant shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
-            <div class="lg:col-span-8 aspect-[16/9] bg-surface-container-low overflow-hidden">
-              <img src="./images/webp/fb-portada.webp" alt="Portada oficial de Koria Joyas y Accesorios en Facebook" width="960" height="542" loading="lazy" decoding="async" class="w-full h-full object-cover">
-            </div>
-            <div class="lg:col-span-4 p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
-              <span class="font-mono text-mono-sm text-secondary uppercase">@koriajoyasyaccesorios</span>
-              <h2 class="font-headline text-headline-md text-on-surface text-balance">Joyas hechas arte en Perú</h2>
-              <p class="font-body text-body-md text-on-surface-variant text-pretty">
-                Sigue nuestras colecciones en vivo, lanzamientos de edición limitada y pedidos personalizados en redes sociales.
-              </p>
-              <div class="flex flex-wrap gap-2 pt-1">
-                <a href="https://www.facebook.com/share/1B8JDPEZAZ/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm hover:bg-primary-container transition-colors">
-                  <span>Ver en Facebook</span>
-                </a>
-                <a href="https://www.instagram.com/koriajoyasyaccesorios" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-low text-on-surface font-label text-label-sm hover:bg-surface-container transition-colors">
-                  <span>Instagram</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- Catálogo: Categorías + Lista de Productos -->
       <section id="catalogo" class="py-section bg-surface">
         <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
@@ -403,18 +307,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </p>
             </div>
             <span class="font-mono text-mono-sm text-on-surface-variant bg-surface-container-low px-3 py-1.5 rounded-full border border-outline-variant self-start md:self-end" id="catalog-count" data-design-text-token="mono-sm">
-              45 DISEÑOS
+              49 DISEÑOS
             </span>
           </div>
 
           <!-- Tarjetas de Categorías Oficiales (derivan a la lista de productos) -->
-          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md">
+          <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-gutter-md">
             <button type="button" data-category-jump="collares" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex flex-col gap-2">
               <div class="aspect-square rounded-md bg-surface-container-low p-2 overflow-hidden flex items-center justify-center">
                 <img src="./images/webp/koria-003.webp" alt="Categoría Collares" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
               </div>
               <span class="font-title text-title-md text-on-surface group-hover:text-primary">Collares</span>
-              <span class="font-mono text-mono-sm text-secondary">8 diseños →</span>
+              <span class="font-mono text-mono-sm text-secondary">11 diseños →</span>
             </button>
 
             <button type="button" data-category-jump="pulseras" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex flex-col gap-2">
@@ -423,6 +327,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
               <span class="font-title text-title-md text-on-surface group-hover:text-primary">Pulseras</span>
               <span class="font-mono text-mono-sm text-secondary">15 diseños →</span>
+            </button>
+
+            <button type="button" data-category-jump="tobilleras" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex flex-col gap-2">
+              <div class="aspect-square rounded-md bg-surface-container-low p-2 overflow-hidden flex items-center justify-center">
+                <img src="./images/webp/koria-082.webp" alt="Categoría Tobilleras" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
+              </div>
+              <span class="font-title text-title-md text-on-surface group-hover:text-primary">Tobilleras</span>
+              <span class="font-mono text-mono-sm text-secondary">1 diseño →</span>
             </button>
 
             <button type="button" data-category-jump="protectores" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex flex-col gap-2">
@@ -470,6 +382,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <button type="button" data-filter="pulseras" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
               <span data-design-text-token="label-lg">Pulseras</span>
+            </button>
+
+            <button type="button" data-filter="tobilleras" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="label-lg">Tobilleras</span>
             </button>
 
             <button type="button" data-filter="protectores" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
@@ -632,7 +548,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
           <div class="flex flex-col gap-3">
             <div class="flex items-center gap-3">
-              <img src="./images/webp/logo-header.webp" alt="Logo oficial de Koria Joyas y Accesorios" width="140" height="64" loading="lazy" class="h-11 w-auto rounded-lg border border-outline">
+              <img src="./images/webp/logo-header.webp" alt="Logo oficial de Koria Joyas y Accesorios" width="140" height="64" loading="lazy" class="h-11 w-auto border border-outline">
             </div>
             <p class="font-body text-body-md text-inverse-on-surface opacity-90 text-pretty" data-design-text-token="body-md">
               Una joya, una historia, un diseño que enamora. Venta 100% online con envíos a todo el Perú por Shalom y Rappi.
