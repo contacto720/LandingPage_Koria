@@ -126,7 +126,34 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <style>
     .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; opacity: 0; transition: opacity 0.15s ease-in; }
     html.icons-ready .material-symbols-outlined { opacity: 1; }
+    .smkp-credit-card { display: inline-flex; align-items: center; gap: 14px; padding: 10px 18px; border-radius: 14px; background: #FFFFFF; border: 1px solid rgba(255,255,255,0.2); box-shadow: 0 6px 20px rgba(0,0,0,0.18); text-decoration: none; transition: transform 150ms ease-out; }
+    .smkp-credit-card:hover { transform: translateY(-2px); }
+    .cube-3d-wrapper.nav-cube { position: relative; width: 44px; height: 44px; min-width: 44px; min-height: 44px; perspective: 600px; -webkit-perspective: 600px; flex-shrink: 0; display: inline-block; user-select: none; box-sizing: border-box; }
+    .cube-3d-wrapper * { box-sizing: border-box; }
+    .cube-3d-inner { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; -webkit-transform-style: preserve-3d; animation: rotateCube3D 14s linear infinite; will-change: transform; }
+    .cube-3d-wrapper:hover .cube-3d-inner { animation-play-state: paused; }
+    @keyframes rotateCube3D {
+      0%   { transform: rotateX(-22deg) rotateY(0deg); }
+      15%  { transform: rotateX(-38deg) rotateY(60deg); }
+      30%  { transform: rotateX(6deg)   rotateY(120deg); }
+      50%  { transform: rotateX(-22deg) rotateY(180deg); }
+      65%  { transform: rotateX(-38deg) rotateY(240deg); }
+      80%  { transform: rotateX(6deg)   rotateY(300deg); }
+      100% { transform: rotateX(-22deg) rotateY(360deg); }
+    }
+    .cube-face { position: absolute; inset: 0; width: 100%; height: 100%; background-color: #ffffff; background-size: contain; background-position: center; background-repeat: no-repeat; border: 1px solid rgba(226, 232, 240, 0.85); border-radius: 6px; box-shadow: inset 0 0 10px rgba(15, 23, 42, 0.06); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+    .cube-face.cube-front  { background-image: url('./images/smkp/cube-face-somos-oficial.png'); transform: rotateY(0deg) translateZ(22px); }
+    .cube-face.cube-back   { background-image: url('./images/smkp/cube-face-somos-oficial.png'); transform: rotateY(180deg) translateZ(22px); }
+    .cube-face.cube-right  { background-image: url('./images/smkp/cube-face-mk-oficial.png'); transform: rotateY(90deg) translateZ(22px); }
+    .cube-face.cube-left   { background-image: url('./images/smkp/cube-face-mk-oficial.png'); transform: rotateY(-90deg) translateZ(22px); }
+    .cube-face.cube-top    { background-image: url('./images/smkp/cube-face-peru.png'); transform: rotateX(90deg) translateZ(22px); }
+    .cube-face.cube-bottom { background-image: url('./images/smkp/cube-face-peru.png'); transform: rotateX(-90deg) translateZ(22px); }
+    .official-wordmark { display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1; border-left: 1px solid #e5e7eb; padding-left: 12px; }
+    .official-wordmark .wordmark-glyph { display: block; width: 100%; height: 28px; overflow: hidden; }
+    .official-wordmark .wordmark-glyph img { width: 100%; height: 100%; display: block; object-fit: contain; transform: scale(3.2); transform-origin: center center; }
+    .official-wordmark small { font-family: 'Spline Sans Mono', sans-serif; font-size: 9px; font-weight: 600; letter-spacing: 0.08em; color: #1f2937; margin-top: 3px; }
   </style>
+  <link rel="stylesheet" href="./css/cookies.css">
   <script>
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(function () { document.documentElement.classList.add('icons-ready'); });
@@ -180,16 +207,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <main class="flex-1">
 
-      <!-- Editorial Split Showcase Hero (Portada Oficial Facebook) -->
-      <section id="inicio" class="relative bg-gradient-to-br from-surface via-surface-container-low to-surface-variant/50 border-b border-outline-variant overflow-hidden">
-        <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl md:py-section">
+      <!-- Editorial Split Showcase Hero (con fondo difuminado detrás del slider) -->
+      <section id="inicio" class="relative bg-surface border-b border-outline-variant overflow-hidden">
+        <!-- Capa de fondo difuminada -->
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <img src="./images/webp/koria-020.webp" alt="" class="w-full h-full object-cover blur-2xl opacity-25 scale-110">
+          <div class="absolute inset-0 bg-gradient-to-br from-surface/95 via-surface-container-low/85 to-surface-variant/75"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg py-gutter-xl md:py-section">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
             <!-- Capa tipográfica publicitaria -->
             <div class="lg:col-span-5 flex flex-col items-start gap-gutter-md">
-              <span role="status" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface-variant border border-outline-variant text-on-surface-variant font-body text-label-sm">
-                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">auto_awesome</span>
-                <span data-design-text-token="label-sm">Hecho a mano · Diseños personalizados</span>
-              </span>
+              <div class="flex flex-wrap items-center gap-2">
+                <span role="status" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-variant border border-outline-variant text-on-surface-variant font-body text-label-sm">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">auto_awesome</span>
+                  <span data-design-text-token="label-sm">Hecho a mano · Personalizados</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-secondary-container border border-secondary/30 text-on-secondary-container font-body text-label-sm">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">workspace_premium</span>
+                  <span data-design-text-token="label-sm">Asociados a la CCL</span>
+                </span>
+              </div>
 
               <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-md text-on-surface text-balance">
                 Una joya, una historia, un diseño que enamora
@@ -227,21 +265,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="lg:col-span-7 relative">
               <div class="relative rounded-2xl border border-outline-variant bg-surface-container-lowest p-2 shadow-lg">
                 <div id="hero-carousel" class="relative aspect-[16/9] rounded-xl overflow-hidden bg-surface-container-low">
-                  <!-- Slide 1: Portada oficial de Facebook -->
-                  <div data-hero-slide data-caption="Portada Oficial · @koriajoyasyaccesorios" class="absolute inset-0 transition-opacity duration-500 opacity-100">
-                    <img src="./images/webp/fb-portada.webp" alt="Portada oficial de Facebook de Koria Joyas y Accesorios" width="960" height="542" fetchpriority="high" decoding="async" class="w-full h-full object-cover">
+                  <!-- Slide 1: Pulseras Doble Hebra y Medallas -->
+                  <div data-hero-slide data-caption="Pulseras Doble Hebra en Cristales, Perlas y Medallas" class="absolute inset-0 transition-opacity duration-500 opacity-100 bg-surface-variant/30 flex items-center justify-center p-3">
+                    <img src="./images/webp/koria-020.webp" alt="Exhibidor real de pulseras doble hebra en cristales y perlas" fetchpriority="high" decoding="async" class="w-full h-full object-contain rounded-lg">
                   </div>
-                  <!-- Slide 2: Pulseras Doble Hebra y Medallas -->
-                  <div data-hero-slide data-caption="Pulseras Doble Hebra en Cristales, Perlas y Medallas" class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none bg-surface-variant/30 flex items-center justify-center p-3">
-                    <img src="./images/webp/koria-020.webp" alt="Exhibidor real de pulseras doble hebra en cristales y perlas" loading="lazy" decoding="async" class="w-full h-full object-contain rounded-lg">
-                  </div>
-                  <!-- Slide 3: Colección Piedras Naturales -->
+                  <!-- Slide 2: Colección Piedras Naturales -->
                   <div data-hero-slide data-caption="Pulseras Personalizadas en Piedra Volcánica, Ágata y Ónix" class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none bg-surface-variant/30 flex items-center justify-center p-3">
                     <img src="./images/webp/koria-079.webp" alt="Colección real de pulseras en piedras naturales" loading="lazy" decoding="async" class="w-full h-full object-contain rounded-lg">
                   </div>
-                  <!-- Slide 4: Protectores de Hogar y Auto -->
+                  <!-- Slide 3: Protectores de Hogar y Auto -->
                   <div data-hero-slide data-caption="Protectores para Hogar y Auto en Zamac y Cristales" class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none bg-surface-variant/30 flex items-center justify-center p-3">
                     <img src="./images/webp/koria-046.webp" alt="Protector artesanal Señor de los Milagros con borla crema" loading="lazy" decoding="async" class="w-full h-full object-contain rounded-lg">
+                  </div>
+                  <!-- Slide 4: Collares en Madera y Murano -->
+                  <div data-hero-slide data-caption="Collares Artesanales en Madera, Murano y Acero" class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none bg-surface-variant/30 flex items-center justify-center p-3">
+                    <img src="./images/webp/koria-003.webp" alt="Collar Árbol de la Vida multicolor en madera natural" loading="lazy" decoding="async" class="w-full h-full object-contain rounded-lg">
                   </div>
                   <!-- Slide 5: El Taller de Koria -->
                   <div data-hero-slide data-caption="El Taller de Koria · Clases Presenciales y Online" class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none bg-surface-variant/30 flex items-center justify-center p-3">
@@ -261,7 +299,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <div class="mt-2.5 px-2 pb-1 flex flex-wrap items-center justify-between gap-2 text-label-sm text-on-surface-variant">
                   <span class="inline-flex items-center gap-1.5 font-mono text-mono-sm">
                     <span class="w-2 h-2 rounded-full bg-secondary"></span>
-                    <span id="hero-caption">Portada Oficial · @koriajoyasyaccesorios</span>
+                    <span id="hero-caption">Pulseras Doble Hebra en Cristales, Perlas y Medallas</span>
                   </span>
                   <div id="hero-dots" class="flex items-center gap-0.5" role="group" aria-label="Indicadores de portada">
                     <button type="button" data-hero-dot aria-label="Portada 1" aria-current="true" class="min-w-[24px] min-h-[24px] p-1.5 flex items-center justify-center"><span class="block h-2 w-6 rounded-full bg-primary transition-all duration-200"></span></button>
@@ -324,6 +362,32 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
+      <!-- Portada Oficial de Marca (Facebook) -->
+      <section class="bg-surface-container-low py-gutter-xl border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="bg-surface-container-lowest rounded-2xl border border-outline-variant shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-8 aspect-[16/9] bg-surface-container-low overflow-hidden">
+              <img src="./images/webp/fb-portada.webp" alt="Portada oficial de Koria Joyas y Accesorios en Facebook" width="960" height="542" loading="lazy" decoding="async" class="w-full h-full object-cover">
+            </div>
+            <div class="lg:col-span-4 p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+              <span class="font-mono text-mono-sm text-secondary uppercase">@koriajoyasyaccesorios</span>
+              <h2 class="font-headline text-headline-md text-on-surface text-balance">Joyas hechas arte en Perú</h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                Sigue nuestras colecciones en vivo, lanzamientos de edición limitada y pedidos personalizados en redes sociales.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <a href="https://www.facebook.com/share/1B8JDPEZAZ/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm hover:bg-primary-container transition-colors">
+                  <span>Ver en Facebook</span>
+                </a>
+                <a href="https://www.instagram.com/koriajoyasyaccesorios" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-low text-on-surface font-label text-label-sm hover:bg-surface-container transition-colors">
+                  <span>Instagram</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Catálogo: Categorías + Lista de Productos -->
       <section id="catalogo" class="py-section bg-surface">
         <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
@@ -338,20 +402,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </p>
             </div>
             <span class="font-mono text-mono-sm text-on-surface-variant bg-surface-container-low px-3 py-1.5 rounded-full border border-outline-variant self-start md:self-end" id="catalog-count" data-design-text-token="mono-sm">
-              43 DISEÑOS
+              45 DISEÑOS
             </span>
           </div>
 
-          <!-- Tarjetas de Categorías (derivan a la lista de productos) -->
+          <!-- Tarjetas de Categorías Oficiales (derivan a la lista de productos) -->
           <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md">
-            <button type="button" data-category-jump="pulseras" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex flex-col gap-2">
-              <div class="aspect-square rounded-md bg-surface-container-low p-2 overflow-hidden flex items-center justify-center">
-                <img src="./images/webp/koria-020.webp" alt="Categoría Pulseras" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
-              </div>
-              <span class="font-title text-title-md text-on-surface group-hover:text-primary">Pulseras</span>
-              <span class="font-mono text-mono-sm text-secondary">15 diseños →</span>
-            </button>
-
             <button type="button" data-category-jump="collares" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex flex-col gap-2">
               <div class="aspect-square rounded-md bg-surface-container-low p-2 overflow-hidden flex items-center justify-center">
                 <img src="./images/webp/koria-003.webp" alt="Categoría Collares" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
@@ -360,35 +416,43 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span class="font-mono text-mono-sm text-secondary">8 diseños →</span>
             </button>
 
-            <button type="button" data-category-jump="protectores" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary transition-colors flex flex-col gap-2">
+            <button type="button" data-category-jump="pulseras" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex flex-col gap-2">
               <div class="aspect-square rounded-md bg-surface-container-low p-2 overflow-hidden flex items-center justify-center">
-                <img src="./images/webp/koria-046.webp" alt="Categoría Protectores Hogar y Auto" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
+                <img src="./images/webp/koria-020.webp" alt="Categoría Pulseras" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
               </div>
-              <span class="font-title text-title-md text-on-surface group-hover:text-primary">Protectores</span>
-              <span class="font-mono text-mono-sm text-secondary">8 diseños →</span>
+              <span class="font-title text-title-md text-on-surface group-hover:text-primary">Pulseras</span>
+              <span class="font-mono text-mono-sm text-secondary">15 diseños →</span>
             </button>
 
-            <button type="button" data-category-jump="denarios" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary transition-colors flex flex-col gap-2">
+            <button type="button" data-category-jump="protectores" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex flex-col gap-2">
               <div class="aspect-square rounded-md bg-surface-container-low p-2 overflow-hidden flex items-center justify-center">
-                <img src="./images/webp/koria-041.webp" alt="Categoría Denarios y Detentes" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
+                <img src="./images/webp/koria-046.webp" alt="Categoría Protectores para el hogar y auto" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
               </div>
-              <span class="font-title text-title-md text-on-surface group-hover:text-primary">Denarios</span>
-              <span class="font-mono text-mono-sm text-secondary">2 diseños →</span>
+              <span class="font-title text-title-md text-on-surface group-hover:text-primary">Protectores Hogar y Auto</span>
+              <span class="font-mono text-mono-sm text-secondary">10 diseños →</span>
             </button>
 
-            <button type="button" data-category-jump="llaveros" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary transition-colors flex flex-col gap-2">
+            <button type="button" data-category-jump="llaveros" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex flex-col gap-2">
               <div class="aspect-square rounded-md bg-surface-container-low p-2 overflow-hidden flex items-center justify-center">
-                <img src="./images/webp/koria-084.webp" alt="Categoría Llaveros y Straps" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
+                <img src="./images/webp/koria-084.webp" alt="Categoría Llaveros" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
               </div>
               <span class="font-title text-title-md text-on-surface group-hover:text-primary">Llaveros</span>
               <span class="font-mono text-mono-sm text-secondary">5 diseños →</span>
             </button>
 
-            <button type="button" data-category-jump="lentes" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary transition-colors flex flex-col gap-2">
+            <button type="button" data-category-jump="rosarios" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex flex-col gap-2">
               <div class="aspect-square rounded-md bg-surface-container-low p-2 overflow-hidden flex items-center justify-center">
-                <img src="./images/webp/koria-030.webp" alt="Categoría Colgadores de Lentes" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
+                <img src="./images/webp/koria-050.webp" alt="Categoría Rosarios" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
               </div>
-              <span class="font-title text-title-md text-on-surface group-hover:text-primary">Colgadores de Lentes</span>
+              <span class="font-title text-title-md text-on-surface group-hover:text-primary">Rosarios</span>
+              <span class="font-mono text-mono-sm text-secondary">2 diseños →</span>
+            </button>
+
+            <button type="button" data-category-jump="portalentes" class="group text-left bg-surface-container-lowest rounded-lg border border-outline-variant p-3 shadow-sm hover:border-primary hover:-translate-y-0.5 hover:shadow-md transition-all duration-200 flex flex-col gap-2">
+              <div class="aspect-square rounded-md bg-surface-container-low p-2 overflow-hidden flex items-center justify-center">
+                <img src="./images/webp/koria-030.webp" alt="Categoría Portalentes" loading="lazy" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300">
+              </div>
+              <span class="font-title text-title-md text-on-surface group-hover:text-primary">Portalentes</span>
               <span class="font-mono text-mono-sm text-secondary">5 diseños →</span>
             </button>
           </div>
@@ -399,28 +463,28 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span data-design-text-token="label-lg">Todos</span>
             </button>
 
-            <button type="button" data-filter="pulseras" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-              <span data-design-text-token="label-lg">Pulseras</span>
-            </button>
-
             <button type="button" data-filter="collares" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
               <span data-design-text-token="label-lg">Collares</span>
             </button>
 
-            <button type="button" data-filter="protectores" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-              <span data-design-text-token="label-lg">Protectores Hogar y Auto</span>
+            <button type="button" data-filter="pulseras" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="label-lg">Pulseras</span>
             </button>
 
-            <button type="button" data-filter="denarios" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-              <span data-design-text-token="label-lg">Denarios y Detentes</span>
+            <button type="button" data-filter="protectores" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="label-lg">Protectores para el hogar y auto</span>
             </button>
 
             <button type="button" data-filter="llaveros" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
               <span data-design-text-token="label-lg">Llaveros</span>
             </button>
 
-            <button type="button" data-filter="lentes" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
-              <span data-design-text-token="label-lg">Colgadores de Lentes</span>
+            <button type="button" data-filter="rosarios" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="label-lg">Rosarios</span>
+            </button>
+
+            <button type="button" data-filter="portalentes" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 px-4 py-2 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface-variant font-body text-label-lg transition-colors duration-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="label-lg">Portalentes</span>
             </button>
           </div>
 
@@ -435,12 +499,43 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
             <div class="lg:col-span-5">
               <div class="bg-surface-container-lowest p-gutter-md rounded-xl border border-outline-variant shadow-sm">
-                <div class="aspect-[3/4] rounded-lg overflow-hidden bg-surface-container">
-                  <img src="./images/webp/magy-huapaya.webp" alt="Magy Huapaya, creadora y diseñadora de Koria Joyas y Accesorios" width="720" height="960" loading="lazy" decoding="async" class="w-full h-full object-cover object-top">
+                <div id="magy-carousel" class="relative aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low">
+                  <!-- Slide 1: CCL -->
+                  <div data-hero-slide data-caption="Magaly Edith Huapaya Vargas (Magy Huapaya) en la Cámara de Comercio de Lima (CCL)." class="absolute inset-0 transition-opacity duration-500 opacity-100 flex items-center justify-center">
+                    <img src="./images/webp/magy-ccl-real.webp" alt="Magy Huapaya en evento de la Cámara de Comercio de Lima (CCL)" loading="lazy" decoding="async" class="w-full h-full object-contain">
+                  </div>
+                  <!-- Slide 2: Feria Magdalena -->
+                  <div data-hero-slide data-caption="Dictando El Taller de Koria en la Feria Solidaria Artesanías del Perú." class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none flex items-center justify-center">
+                    <img src="./images/webp/koria-032.webp" alt="Magy Huapaya dictando taller presencial en Feria Solidaria Magdalena" loading="lazy" decoding="async" class="w-full h-full object-contain">
+                  </div>
+                  <!-- Slide 3: Jornada MIMP -->
+                  <div data-hero-slide data-caption="Taller comunitario de bisutería artesanal guiado por Magy Huapaya." class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none flex items-center justify-center">
+                    <img src="./images/webp/koria-036.webp" alt="Magy Huapaya enseñando bisutería artesanal al aire libre" loading="lazy" decoding="async" class="w-full h-full object-contain">
+                  </div>
+                  <!-- Slide 4: Sesión creativa -->
+                  <div data-hero-slide data-caption="Sesión práctica creativa en El Taller de Koria." class="absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none flex items-center justify-center">
+                    <img src="./images/webp/koria-039.webp" alt="Sesión práctica en El Taller de Koria con caballete oficial" loading="lazy" decoding="async" class="w-full h-full object-contain">
+                  </div>
+
+                  <button id="magy-prev" type="button" aria-label="Foto anterior de Magy" class="absolute left-2.5 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-surface-container-lowest/90 border border-outline-variant text-on-surface flex items-center justify-center shadow-sm hover:bg-surface-container-lowest transition-colors">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+                  </button>
+                  <button id="magy-next" type="button" aria-label="Siguiente foto de Magy" class="absolute right-2.5 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-surface-container-lowest/90 border border-outline-variant text-on-surface flex items-center justify-center shadow-sm hover:bg-surface-container-lowest transition-colors">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span>
+                  </button>
                 </div>
-                <p class="font-body text-body-md text-on-surface-variant pt-gutter-md px-gutter-xs" data-design-text-token="body-md">
-                  Magaly Edith Huapaya Vargas (<strong class="text-on-surface">Magy Huapaya</strong>), fundadora y diseñadora de Koria Joyas y Accesorios.
-                </p>
+
+                <div class="pt-gutter-md px-gutter-xs flex flex-col gap-2">
+                  <div id="magy-dots" class="flex items-center justify-center gap-0.5" role="group" aria-label="Indicadores de fotos de Magy">
+                    <button type="button" data-hero-dot aria-label="Foto 1" aria-current="true" class="min-w-[24px] min-h-[24px] p-1.5 flex items-center justify-center"><span class="block h-2 w-6 rounded-full bg-primary transition-all duration-200"></span></button>
+                    <button type="button" data-hero-dot aria-label="Foto 2" aria-current="false" class="min-w-[24px] min-h-[24px] p-1.5 flex items-center justify-center"><span class="block h-2 w-2 rounded-full bg-outline-variant transition-all duration-200"></span></button>
+                    <button type="button" data-hero-dot aria-label="Foto 3" aria-current="false" class="min-w-[24px] min-h-[24px] p-1.5 flex items-center justify-center"><span class="block h-2 w-2 rounded-full bg-outline-variant transition-all duration-200"></span></button>
+                    <button type="button" data-hero-dot aria-label="Foto 4" aria-current="false" class="min-w-[24px] min-h-[24px] p-1.5 flex items-center justify-center"><span class="block h-2 w-2 rounded-full bg-outline-variant transition-all duration-200"></span></button>
+                  </div>
+                  <p id="magy-caption" class="font-body text-body-md text-on-surface-variant text-center" data-design-text-token="body-md">
+                    Magaly Edith Huapaya Vargas (Magy Huapaya) en la Cámara de Comercio de Lima (CCL).
+                  </p>
+                </div>
               </div>
             </div>
 
@@ -519,7 +614,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
 
             <div class="lg:col-span-6 min-h-[340px] bg-surface-container-low flex items-center justify-center p-4">
-              <img src="./images/webp/koria-059.webp" alt="Mesa de trabajo y caballete real de El Taller de Koria con dijes, pinzas e hilos" loading="lazy" decoding="async" class="w-full max-h-[460px] object-contain rounded-lg">
+              <video controls playsinline preload="metadata" poster="./images/webp/koria-059.webp" class="w-full max-h-[460px] rounded-lg bg-surface-container shadow-sm">
+                <source src="./video/koria-video-2.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
+              </video>
             </div>
           </div>
         </div>
@@ -528,7 +626,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </main>
 
     <!-- Footer & Redes Sociales -->
-    <footer id="contacto" class="bg-inverse-surface text-inverse-on-surface py-gutter-xl border-t border-outline-variant">
+    <footer id="contacto" class="bg-inverse-surface text-inverse-on-surface py-gutter-xl pb-24 md:pb-gutter-xl border-t border-outline-variant">
       <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
           <div class="flex flex-col gap-3">
@@ -577,8 +675,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             LIMA, PERÚ · ENVÍOS SHALOM Y RAPPI
           </span>
         </div>
+
+        <div class="pt-gutter-md border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span class="font-label text-label-sm text-inverse-on-surface/75 uppercase">Desarrollo web &amp; tecnología por:</span>
+          <a href="https://somosmarketingperu.com" target="_blank" rel="noopener noreferrer" class="smkp-credit-card" aria-label="Realizado por Somos Marketing Perú E.I.R.L.">
+            <div class="cube-3d-wrapper nav-cube" aria-hidden="true">
+              <div class="cube-3d-inner">
+                <div class="cube-face cube-front"></div>
+                <div class="cube-face cube-back"></div>
+                <div class="cube-face cube-right"></div>
+                <div class="cube-face cube-left"></div>
+                <div class="cube-face cube-top"></div>
+                <div class="cube-face cube-bottom"></div>
+              </div>
+            </div>
+            <span class="official-wordmark">
+              <span class="wordmark-glyph"><img src="./images/smkp/cube-face-somos-oficial.png" alt="Somos" width="120" height="24"></span>
+              <small>MARKETING PERÚ E.I.R.L.</small>
+            </span>
+          </a>
+        </div>
       </div>
     </footer>
+
+    <!-- Sticky Bottom WhatsApp Bar (Mobile Conversion) -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-surface border-t border-outline-variant px-gutter-md py-gutter-sm">
+      <a href="https://wa.me/51935511777?text=Hola%20Koria%2C%20quiero%20hacer%20una%20consulta%20por%20WhatsApp." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-primary text-on-primary font-body text-label-lg shadow-sm">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+        <span>Consultar por WhatsApp · 935 511 777</span>
+      </a>
+    </div>
 
   </div>
 
@@ -630,5 +756,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <script type="module" src="./js/app.js"></script>
+  <script defer src="./js/cookies.js"></script>
 </body>
 </html>

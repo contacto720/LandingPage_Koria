@@ -20,6 +20,16 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   heroCarousel.init();
 
+  const magyCarousel = new HeroCarouselController({
+    containerEl: document.getElementById('magy-carousel'),
+    prevBtn: document.getElementById('magy-prev'),
+    nextBtn: document.getElementById('magy-next'),
+    dotsEl: document.getElementById('magy-dots'),
+    captionEl: document.getElementById('magy-caption'),
+    intervalMs: 5500,
+  });
+  magyCarousel.init();
+
   const quickViewModal = new QuickViewModal({
     modalEl: document.getElementById('quick-view-modal'),
     waBuilder,

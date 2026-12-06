@@ -3,12 +3,12 @@
  * Aplica DRY mediante valores por defecto por categoría y constructor compacto de ítems.
  */
 const CATEGORY_DEFAULTS = {
-  pulseras: { prefix: 'PULSERAS', dimensions: 'Ajustable a tu muñeca', productionTime: '2 a 4 días hábiles' },
   collares: { prefix: 'COLLARES', dimensions: '45 cm aprox. (personalizable)', productionTime: '2 a 4 días hábiles' },
-  protectores: { prefix: 'PROTECTORES', dimensions: 'Ideal para puerta o espejo retrovisor', productionTime: '2 a 3 días hábiles' },
-  denarios: { prefix: 'DENARIOS', dimensions: 'Formato bolsillo o recuerdo', productionTime: 'Individual o por volumen' },
+  pulseras: { prefix: 'PULSERAS', dimensions: 'Ajustable a tu muñeca', productionTime: '2 a 4 días hábiles' },
+  protectores: { prefix: 'PROTECTORES HOGAR Y AUTO', dimensions: 'Ideal para puerta, hogar o espejo retrovisor', productionTime: '2 a 3 días hábiles' },
   llaveros: { prefix: 'LLAVEROS', dimensions: 'Estándar para llaves, mochila o cartera', productionTime: '2 a 3 días hábiles' },
-  lentes: { prefix: 'COLGADORES DE LENTES', dimensions: '70 cm aprox. (gomas ajustables)', productionTime: '2 a 3 días hábiles' },
+  rosarios: { prefix: 'ROSARIOS', dimensions: 'Medida tradicional o bolsillo', productionTime: 'A pedido (2 a 4 días hábiles)' },
+  portalentes: { prefix: 'PORTALENTES', dimensions: '70 cm aprox. (gomas ajustables)', productionTime: '2 a 3 días hábiles' },
 };
 
 /**
@@ -139,12 +139,21 @@ export const KORIA_CONFIG = {
       'Cristales lila, medalla San Benito zamac plateado, borla', ['Lila', 'Transparente', 'Plata']),
 
     // ======================== DENARIOS (2) ========================
-    item('denario-santa-rosa', 'denarios', 'CRISTAL Y MEDALLA', 'Denario Santa Rosa de Lima', 'Recuerdos y devoción', 'koria-041',
-      'Denario elaborado con cristales facetados rojos y transparentes, rosa decorativa y medalla de Santa Rosa de Lima.',
+    // ==================== DENARIOS PARA HOGAR (DENTRO DE PROTECTORES) ====================
+    item('denario-santa-rosa', 'protectores', 'DENARIO HOGAR · CRISTAL', 'Denario Protector Santa Rosa de Lima', 'Hogar y devoción', 'koria-041',
+      'Denario elaborado con cristales facetados rojos y transparentes, rosa decorativa y medalla de Santa Rosa de Lima para el hogar.',
       'Cristales facetados, medalla religiosa, herrajes resistentes', ['Rojo', 'Transparente']),
-    item('denario-nudos-san-benito', 'denarios', 'CORDÓN TRENZADO', 'Denario de Nudos Llave San Benito', 'Recuerdos y eventos', 'koria-052',
-      'Tejido íntegramente con nudos artesanales en cordón rojo resistente y medalla llave de San Benito en zamac.',
+    item('denario-nudos-san-benito', 'protectores', 'DENARIO HOGAR · CORDÓN', 'Denario de Nudos Llave San Benito', 'Hogar y recuerdos', 'koria-052',
+      'Tejido íntegramente con nudos artesanales en cordón rojo resistente y medalla llave de San Benito en zamac para proteger el hogar.',
       'Cordón trenzado, medalla llave de San Benito en zamac', ['Rojo', 'Negro', 'Personalizable']),
+
+    // ==================== ROSARIOS (2) ====================
+    item('rosario-cristal-perlas', 'rosarios', 'CRISTAL DE MURANO Y PERLAS', 'Rosarios Artesanales de Cristal y Perlas', 'Diseño personalizado', 'koria-050',
+      'Rosarios hechos a mano con cuentas seleccionadas, cristales tornasol, perlas y medallas en zamac o plata 950 para ceremonias y devoción.',
+      'Cristal de Murano, perlas, madera natural y medalla en zamac/plata', ['Crema', 'Madera Natural', 'Tornasol']),
+    item('rosario-madera-hilo', 'rosarios', 'MADERA Y CORDÓN TEJIDO', 'Rosarios Tejidos en Madera Natural', 'A pedido / Eventos', 'koria-053',
+      'Rosarios artesanales elaborados con cuentas de madera natural y cordón tejido a mano, ideales para bautizos, comuniones y recuerdos.',
+      'Madera natural, cordón resistente, medalla de San Benito', ['Madera Natural', 'Crema']),
 
     // ======================== LLAVEROS (5) ========================
     item('llavero-paracord-guinda', 'llaveros', 'PARACORD PERSONALIZADO', 'Llavero Paracord Guinda Personalizado', 'Souvenirs y regalos', 'koria-084',
@@ -164,19 +173,20 @@ export const KORIA_CONFIG = {
       'Piedras naturales, cristal de Murano y herrajes resistentes', ['Combinaciones personalizadas']),
 
     // ======================== LENTES (5) ========================
-    item('colgador-lentes-rosas-coral', 'lentes', 'CRISTALES Y ROSAS', 'Colgador Lentes Blanco y Rosas Coral', 'A tu medida', 'koria-030',
-      'Cadenita artesanal para lentes con cristales aurora boreal, separadores dorados, rosas de resina coral y sujetadores de goma.',
+    // ======================== PORTALENTES (5) ========================
+    item('colgador-lentes-rosas-coral', 'portalentes', 'CRISTALES Y ROSAS', 'Portalentes Blanco y Rosas Coral', 'A tu medida', 'koria-030',
+      'Cadenita artesanal portalentes con cristales aurora boreal, separadores dorados, rosas de resina coral y sujetadores de goma.',
       'Cristales traslúcidos, separadores dorados, flores de resina', ['Blanco', 'Coral', 'Dorado']),
-    item('colgador-lentes-negro-rosa', 'lentes', 'CRISTALES Y FLORES', 'Colgador Lentes Negro, Rosa y Flores', 'A tu medida', 'koria-026',
+    item('colgador-lentes-negro-rosa', 'portalentes', 'CRISTALES Y FLORES', 'Portalentes Negro, Rosa y Flores', 'A tu medida', 'koria-026',
       'Combinación elegante de cuentas negras y blancas con cristales rosa, separadores dorados y florecitas pastel.',
       'Cuentas acrílicas, cristales rosa, flores de resina, gomas', ['Negro', 'Rosa Pastel', 'Dorado']),
-    item('colgador-lentes-zafiro', 'lentes', 'CRISTALES Y ROSAS', 'Colgador Lentes Rosas Crema y Zafiro', 'A tu medida', 'koria-027',
+    item('colgador-lentes-zafiro', 'portalentes', 'CRISTALES Y ROSAS', 'Portalentes Rosas Crema y Zafiro', 'A tu medida', 'koria-027',
       'Cristales en tonos rosa pálido, malva y azul zafiro combinados con rosas de resina crema y cuentas doradas.',
       'Cristales facetados, rosas de resina, cuentas doradas, gomas', ['Crema', 'Azul Zafiro', 'Rosa']),
-    item('colgador-lentes-chakras-menta', 'lentes', 'PIEDRA NATURAL', 'Colgador Lentes 7 Chakras y Perlas', 'A tu medida', 'koria-028',
+    item('colgador-lentes-chakras-menta', 'portalentes', 'PIEDRA NATURAL', 'Portalentes 7 Chakras y Perlas', 'A tu medida', 'koria-028',
       'Mostacillas verde menta combinadas con piedras naturales de los 7 chakras en chips y perla de río.',
       'Piedras naturales 7 chakras, perla de río, mostacillas menta', ['Verde Menta', '7 Chakras']),
-    item('colgador-lentes-perlas-corazones', 'lentes', 'PERLAS Y CRISTALES', 'Colgador Lentes Perlas y Corazones', 'A tu medida', 'koria-031',
+    item('colgador-lentes-perlas-corazones', 'portalentes', 'PERLAS Y CRISTALES', 'Portalentes Perlas y Corazones', 'A tu medida', 'koria-031',
       'Perlas crema combinadas con cristales rojos facetados, mostacillas negras y corazones acrílicos.',
       'Perlas crema, cristales rojos, mostacillas, gomas ajustables', ['Crema', 'Rojo', 'Negro']),
   ],
